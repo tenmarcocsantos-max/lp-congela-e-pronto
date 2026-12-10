@@ -88,8 +88,8 @@ fbq('track', 'PageView');
           <source src="congela-e-pronto-vsl-web.mp4" type="video/mp4">
         </video>
       </div>
-      <p class="preco-hero">De <s>R$ 97,00</s> por apenas <strong>R$ 18,90</strong></p>
-      <p class="taxa">Na Cakto, o total é <strong>R$ 19,89</strong> (R$ 18,90 do produto + R$ 0,99 de taxa da plataforma).</p>
+      <p class="preco-hero">De <s>R$ 97,00</s> por apenas <strong>R$ 9,90</strong></p>
+      <p class="taxa">Na Cakto, o total é <strong>R$ 10,89</strong> (R$ 9,90 do produto + R$ 0,99 de taxa da plataforma).</p>
       <a class="cta js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309">QUERO MINHA SEMANA RESOLVIDA<small>Acesso imediato após a confirmação do pagamento</small></a>
       <div class="garantia-mini"><strong>Garantia de 7 dias:</strong> Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</div>
     </div>
@@ -156,8 +156,8 @@ fbq('track', 'PageView');
       <h3 style="color:var(--verde-esc)">Congela &amp; Pronto — ebook completo</h3>
       <p>60 receitas para congelar + guia de congelamento + rotação de 4 semanas + listas de compras</p>
       <p><s>De R$ 97,00</s></p>
-      <p class="grande">R$ 18,90</p>
-      <p class="parcela">Total na Cakto: R$ 18,90 + R$ 0,99 de taxa da plataforma = <strong>R$ 19,89</strong><br>Pagamento via Pix ou cartão de crédito</p>
+      <p class="grande">R$ 9,90</p>
+      <p class="parcela">Total na Cakto: R$ 9,90 + R$ 0,99 de taxa da plataforma = <strong>R$ 10,89</strong><br>Pagamento via Pix ou cartão de crédito</p>
       <a class="cta js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309" style="width:100%">QUERO O CONGELA &amp; PRONTO<small>Clique e garanta o seu agora</small></a>
       <div class="garantia-box"><strong>SUA COMPRA ESTÁ PROTEGIDA:</strong><br>Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</div>
     </div>
@@ -181,12 +181,12 @@ fbq('track', 'PageView');
   <div class="wrap">
     <h2>Sua próxima semana pode ser a primeira sem panela todo dia</h2>
     <p style="max-width:620px;margin:0 auto 20px">Baixe agora, escolha as primeiras receitas e faça sua primeira sessão de domingo. Daqui a uma semana, a pergunta das 18h vai ter uma resposta só: <strong>"tem no freezer, é só aquecer".</strong></p>
-    <a class="cta js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309">SIM, QUERO O CONGELA &amp; PRONTO POR R$ 18,90<small>Acesso imediato • Pix ou cartão • Total de R$ 19,89 na Cakto (R$ 18,90 + R$ 0,99 de taxa)</small></a>
+    <a class="cta js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309">SIM, QUERO O CONGELA &amp; PRONTO POR R$ 9,90<small>Acesso imediato • Pix ou cartão • Total de R$ 10,89 na Cakto (R$ 9,90 + R$ 0,99 de taxa)</small></a>
     <div class="garantia-mini" style="max-width:560px;margin-left:auto;margin-right:auto"><strong>Lembrete:</strong> Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.</div>
   </div>
 </section>
 
-<div class="flutuante"><a class="js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309">QUERO O CONGELA &amp; PRONTO — R$ 18,90</a></div>
+<div class="flutuante"><a class="js-checkout" href="https://pay.cakto.com.br/a5ha53a_1433309">QUERO O CONGELA &amp; PRONTO — R$ 9,90</a></div>
 
 <footer>
   <p>Congela &amp; Pronto — Receitas para Congelar e a Semana Resolvida • Produto digital (ebook em PDF)</p>
@@ -221,7 +221,7 @@ fbq('track', 'PageView');
   document.querySelectorAll('.js-checkout').forEach(function(btn){
     btn.addEventListener('click', function(){
       track('CTAClick',{button:'checkout'});
-      if(window.fbq) fbq('track','InitiateCheckout',{value:18.90,currency:'BRL'});
+      if(window.fbq) fbq('track','InitiateCheckout',{value:9.90,currency:'BRL'});
     });
   });
 })();
